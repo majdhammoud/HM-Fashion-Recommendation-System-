@@ -1,0 +1,70 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.joblib
+*.faiss
+*.index
+
+# Datasets
+data/
+*.parquet
+*.feather
+
+# Generated evaluation outputs
+outputs/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Database backups and private configuration
+backups/
+**/.env
+**/.env.local
+**/.env.production
+*.dump
+
+# Product images and temporary backups
+/frontend/public/products/
+*.bak
+*.zip
+*.npy
+*.npz
+
+# Runtime asset archive
+/HM_Runtime_Assets.tar.gz

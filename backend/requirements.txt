@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+pydantic
+httpx
+psycopg[binary]
+python-dotenv
+torch
+faiss-cpu
+lightgbm
+scikit-learn
